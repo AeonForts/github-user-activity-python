@@ -33,4 +33,4 @@ This project demonstrates working with APIs, parsing JSON, and handling CLI argu
    git clone https://github.com/yourusername/github-activity-cli.git
    cd github-activity-cli
 
-it's part of inspiration from https://roadmap.sh/projects/github-user-activity
+it's part of inspiration from [https://roadmap.sh/projects/github-user-activity](https://roadmap.sh/projects/github-user-activity)
