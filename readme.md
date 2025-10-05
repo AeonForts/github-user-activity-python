@@ -30,7 +30,7 @@ This project demonstrates working with APIs, parsing JSON, and handling CLI argu
 
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/yourusername/github-activity-cli.git](https://github.com/AeonForts/github-user-activity-python.git)
+   git clone https://github.com/AeonForts/github-user-activity-python.git
    cd github-activity-cli
 
 it's part of inspiration from [https://roadmap.sh/projects/github-user-activity](https://roadmap.sh/projects/github-user-activity)
